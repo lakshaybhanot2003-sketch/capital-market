@@ -1,4 +1,4 @@
-# Capstone Project: Capital Market Issuance Monitor (SEBI)
+# Capital Market Issuance Monitor (SEBI)
 
 **Student:** Lakshay Bhanot
 **Roll No.:** 2620982626
